@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luva Premium de Treino – Oferta Exclusiva</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #0c0c0c;
+        color: white;
+    }
+
+    header {
+        text-align: center;
+        padding: 25px;
+        background: #1a1a1a;
+        border-bottom: 2px solid red;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 28px;
+        color: red;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .images img {
+        width: 100%;
+        border-radius: 10px;
+        border: 2px solid red;
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        color: red;
+        margin-top: 40px;
+        font-size: 26px;
+    }
+
+    p {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    .highlight {
+        color: red;
+        font-weight: bold;
+    }
+
+    .buy-btn {
+        display: block;
+        background: red;
+        padding: 18px;
+        text-align: center;
+        font-size: 22px;
+        font-weight: bold;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        margin-top: 25px;
+        transition: .3s;
+    }
+
+    .buy-btn:hover {
+        background: #b30000;
+    }
+
+    /* CONTADOR */
+    .timer-box {
+        margin-top: 30px;
+        background: #1a1a1a;
+        padding: 18px;
+        border-radius: 8px;
+        border: 2px solid red;
+        text-align: center;
+    }
+
+    #timer {
+        font-size: 28px;
+        color: red;
+        font-weight: bold;
+        margin-top: 10px;
+    }
+
+    /* DEPOIMENTOS */
+    .reviews {
+        margin-top: 40px;
+    }
+
+    .review {
+        background: #1b1b1b;
+        border-left: 4px solid red;
+        padding: 15px;
+        border-radius: 6px;
+        margin-bottom: 20px;
+    }
+
+    .review-name {
+        font-weight: bold;
+        font-size: 18px;
+        color: red;
+    }
+
+    .whatsapp-btn {
+        display: block;
+        background: #25d366;
+        padding: 15px;
+        text-align: center;
+        color: #000;
+        font-size: 20px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+        margin-top: 25px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Luva Premium de Treino</h1>
+    <p>A melhor luva para quem busca evolução de verdade.</p>
+</header>
+
+<div class="container">
+
+    <!-- IMAGENS -->
+    <div class="images">
+        
+        <img src="site2.jpeg" alt="Luva de treino 2">
+    </div>
+
+    <!-- COPY OTIMIZADA -->
+    <h2>🔥 Melhore Seus Treinos Imediatamente</h2>
+    <p>
+        Esta luva premium foi desenvolvida para quem busca **treinar com mais conforto, força e segurança**.
+        Ideal para iniciantes e avançados, ela oferece um encaixe firme, proteção reforçada e um visual agressivo
+        que eleva qualquer treino.
+        <br><br>
+        ✨ Punho seguro e extremamente confortável<br>
+        ✨ Absorção de impacto acima da média<br>
+        ✨ Design profissional e acabamento premium<br>
+        ✨ Durável e resistente para treinos longos<br>
+        <br>
+        Aproveite — o preço está <span class="highlight">baixíssimo</span> e pode mudar a qualquer momento.
+    </p>
+
+    <!-- CONTADOR -->
+    <div class="timer-box">
+        ⚠️ <b>Oferta disponível por tempo limitado!</b>
+        <div id="timer">10:00</div>
+        <p>Garanta a sua antes que acabe.</p>
+    </div>
+
+    <!-- BOTÃO SHOPEE -->
+    <a class="buy-btn" href="https://s.shopee.com.br/7plpBPeN60" target="_blank">
+        🔥 COMPRAR AGORA NA SHOPEE
+    </a>
+
+    <!-- DEPOIMENTOS ILUSTRATIVOS -->
+    <h2>⭐ O que compradores estão dizendo</h2>
+    <div class="reviews">
+
+        <div class="review">
+            <div class="review-name">Carlos Henrique</div>
+            “Luva muito confortável! Uso nos treinos de muay thai e encaixou perfeitamente na mão.”
+        </div>
+
+        <div class="review">
+            <div class="review-name">João Victor</div>
+            “Melhor custo-benefício que já comprei na Shopee. Surpreendeu demais pela qualidade!”
+        </div>
+
+        <div class="review">
+            <div class="review-name">Luana Silva</div>
+            “Comprei de presente para meu namorado e ele amou. A luva é linda e super resistente.”
+        </div>
+
+    </div>
+
+    <!-- WHATSAPP -->
+    <a class="whatsapp-btn" href="https://wa.me/5574991919482" target="_blank">
+        💬 Falar comigo no WhatsApp
+    </a>
+
+</div>
+
+<script>
+// CONTADOR DE 10 MINUTOS
+let time = 10 * 60;
+const timer = document.getElementById("timer");
+
+setInterval(() => {
+    let minutes = Math.floor(time / 60);
+    let seconds = time % 60;
+    if (seconds < 10) seconds = "0" + seconds;
+    timer.textContent = `${minutes}:${seconds}`;
+    time--;
+    if (time < 0) time = 0;
+}, 1000);
+</script>
+
+</body>
+</html>
